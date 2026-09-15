@@ -3,7 +3,6 @@
 **Phone:** 050-886-9990 | **Email:** yizharf9@gmail.com | **GitHub:** [github.com/yizharf9/coding](https://github.com/yizharf9/coding) 
 
 Innovative Electrical and Computer Engineering $4^{th}$ year student at **Ben Gurion University**, specializing in Algorithmics, Digital Signal Processing and Machine Learning. Proven experience bridging low-level hardware architecture with high-level data pipelines, demonstrated through applied DSP deployments and state-of-the-art Generative AI research. Actively seeking opportunities to apply strong analytical and programming skills to complex engineering challenges.
-
 ## Projects & Research
 
 **Quantum Key Distribution via Optical Communication** | _Final Project_ | [Link to Project](https://github.com/yizharf9/qkd/tree/simulation)
@@ -29,7 +28,6 @@ Modern generative models still have a limited understanding of spatial structure
 - Designed and simulated DSP algorithms utilizing MATLAB to analyze and visualize complex frequency responses.
     
 - Developed and deployed a software bandpass filter onto physical DSP hardware using Code Composer Studio, evaluating real-time system performance.
-
 ## Technical Skills
 
 - **Programming Languages:** Python (pandas, NumPy), C, Rust, JavaScript, HTML/CSS
@@ -55,6 +53,7 @@ Modern generative models still have a limited understanding of spatial structure
 * Completed a rigorous 320-hour professional certification program specializing in full-stack web development foundations.
 
 **Alliance High School, Tel Aviv** | Full Matriculation, Majors: Physics (5 Units) & Mathematics (5 Units) | _2013-2017_
+<div style="page-break-after: always;"></div>
 
 ## Military Service
 
