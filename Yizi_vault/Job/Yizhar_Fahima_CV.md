@@ -5,15 +5,21 @@
 Innovative Electrical and Computer Engineering $4^{th}$ year student at **Ben Gurion University**, specializing in Algorithmics, Digital Signal Processing and Machine Learning. Proven experience bridging low-level hardware architecture with high-level data pipelines, demonstrated through applied DSP deployments and state-of-the-art Generative AI research. Actively seeking opportunities to apply strong analytical and programming skills to complex engineering challenges.
 ## Projects & Research
 
-**Quantum Key Distribution via Optical Communication** | _Final Project_ | [Link to Project](https://github.com/yizharf9/qkd/tree/simulation)
+**Quantum Key Distribution via Optical Communication** | _Final Project and Scientific Article_ | [Link to Project](https://github.com/yizharf9/qkd/tree/simulation)
  
  The project is about a system of ground-to-satellite communication. My main focus was the atmospheric channel of the lasers used as the signals. I researched methods to solve the biggest hurdle of using the channel - attenuation and atmospheric turbulence that stem from the constant random changes in the pressure and temperature. The project revolved around the communication and physical implications of dealing with the FSOC channel.
+
+- **Scientific Publication** | Co-author | Symmetry (2026), 18(11), 1801. DOI: [Link to Publication](10.3390/sym18111801)
 
 - Evaluated the performance of Adaptive Optics and Data Modulations and their direct effects on the Bit Error Rate (BER) across an FSOC channel.
     
 - Conducted detailed research and analysis on the signal fidelity of single-mode versus multi-mode fiber for atmospheric communication links.
     
-- Co-authored an academic article detailing project findings with a partner, under the guidance of [Prof. Shlomo Greenberg](https://scholar.google.com/citations?user=ndvw4oEAAAAJ&hl=en) , which is currently undergoing the publication process. 
+- Co-authored an academic article detailing project findings with a partner, under the guidance of [Prof. Shlomo Greenberg](https://scholar.google.com/citations?user=ndvw4oEAAAAJ&hl=en) , which is currently undergoing the publication process.
+
+
+
+- Collaborative research on adaptive optics, free-space optical communication and quantum key distribution.
 	
 
 **Generative Models in 3D Artificial Intelligence** | _Academic Project & Paper_ | [link for project content](https://github.com/yizharf9/coding/tree/master/bgu/gen_models/orthogonal_diff)
