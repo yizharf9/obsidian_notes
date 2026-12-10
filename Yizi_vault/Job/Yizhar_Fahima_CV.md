@@ -61,6 +61,20 @@ Modern generative models still have a limited understanding of spatial structure
 **Alliance High School, Tel Aviv** | Full Matriculation, Majors: Physics (5 Units) & Mathematics (5 Units) | _2013-2017_
 <div style="page-break-after: always;"></div>
 
+## Professional Experience
+
+Customer Support Representative | Teleperformance | Lisbon, Portugal | [November, 2026] – Present
+
+- Provide customer support in an international, multicultural working environment.
+
+- Resolve customer inquiries using digital platforms and internal information systems.
+
+- Apply analytical thinking, problem-solving, and communication skills in a fast-paced professional environment.
+
+- Collaborate with team members to ensure efficient service delivery.
+
+
+
 ## Military Service
 
 **Basic Training Squad Commander ("Rovai 02/03")** | Israel Defense Forces (IDF) | _2017 – 2020_ Commanded and trained squads of recruits during basic training cycles.
